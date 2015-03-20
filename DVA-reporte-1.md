@@ -1,0 +1,1 @@
+SELECT `idPROYECTO`,`nomProyecto`,`nb_nombre`,`inf_tituloPersonal`,`nom_nmbNombres`,`nom_apPaterno`,`nom_apMaterno`,`inf_cntTelefono1`,`inf_cntCorreo1`,`tp_finalista` FROM `responsable_vin` LEFT JOIN proyecto USING(`idRESPONSABLE_VIN`) LEFT JOIN categoria USING(`idCategoria`) WHERE `dt_urlCedula`!= "NULL"
